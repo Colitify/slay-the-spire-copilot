@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "slay-the-spire": {
+      "command": "D:/Develop/Anaconda/python.exe",
+      "args": ["src/server_lite.py"],
+      "env": {
+        "SPIRE_URL": "http://127.0.0.1:8080/mcp"
+      }
+    }
+  }
+}
